@@ -26,6 +26,7 @@ Built with **React + Tailwind CSS** (frontend), **Node.js + Express** (backend),
 14. [Data model](#data-model)
 15. [Available scripts](#available-scripts)
 16. [Troubleshooting](#troubleshooting)
+17. [License](#license)
 
 ---
 
@@ -347,3 +348,9 @@ Five MongoDB collections (fields marked _hashed_ are never stored in plaintext):
 ---
 
 Built for local use. To use in production you would add HTTPS, a hardened `JWT_SECRET`, and a managed database — all intentionally out of scope for this MVP.
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE).

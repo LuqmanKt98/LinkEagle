@@ -35,3 +35,6 @@ coverage/
 # QA / internal — not part of the delivered project
 TEST_PROMPT.md
 .playwright-mcp/
+
+# Client spec — kept locally, not published to the public repo
+PRD.pdf
