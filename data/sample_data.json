@@ -1,0 +1,27 @@
+{
+  "demoUser": {
+    "name": "Ava Marketer",
+    "email": "demo@linkeagle.test",
+    "password": "Demo1234!",
+    "note": "Seeded demo account. Credentials are documented in README.md. Change before any real use."
+  },
+  "campaigns": [
+    { "name": "Summer Sale", "description": "Seasonal promotion across social and blog channels." },
+    { "name": "Blog Q3", "description": "Affiliate links embedded in Q3 blog reviews." }
+  ],
+  "links": [
+    { "title": "Summer Sale headphones", "originalUrl": "https://www.amazon.com/dp/B0EXAMPLE?tag=aff-21", "shortCode": "hp7", "campaign": "Summer Sale", "seedClicks": 4120, "seedConversions": 318 },
+    { "title": "Blog review - camera", "originalUrl": "https://www.bestbuy.com/site/example-camera/1234567.p", "shortCode": "cam2", "campaign": "Blog Q3", "seedClicks": 3004, "seedConversions": 221 },
+    { "title": "IG story - skincare", "originalUrl": "https://www.sephora.com/product/example-serum-P00000", "shortCode": "skn9", "campaign": "Summer Sale", "seedClicks": 2540, "seedConversions": 150 },
+    { "title": "YT desc - laptop", "originalUrl": "https://www.dell.com/shop/example-laptop/spd/xps-13", "shortCode": "lap4", "campaign": "Blog Q3", "seedClicks": 1980, "seedConversions": 171 },
+    { "title": "Newsletter - shoes", "originalUrl": "https://www.nike.com/t/air-example-shoe", "shortCode": "sho1", "campaign": "Summer Sale", "seedClicks": 1455, "seedConversions": 96 },
+    { "title": "Podcast - vpn deal", "originalUrl": "https://nordvpn.com/offer/example", "shortCode": "vpn5", "campaign": null, "seedClicks": 1102, "seedConversions": 61 }
+  ],
+  "clickModel": {
+    "note": "The seed script uses each link's seedClicks and seedConversions to synthesize click and conversion history so the dashboard is populated on first run.",
+    "spreadDays": 30,
+    "deviceMix": { "mobile": 0.58, "desktop": 0.30, "tablet": 0.12 },
+    "countryMix": { "US": 0.41, "IN": 0.25, "GB": 0.18, "DE": 0.12, "Other": 0.04 },
+    "referrerMix": { "youtube.com": 0.34, "instagram.com": 0.24, "direct": 0.22, "blog": 0.20 }
+  }
+}

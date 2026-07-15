@@ -1,0 +1,35 @@
+{
+  "name": "linkeagle-backend",
+  "version": "1.0.0",
+  "description": "LinkEagle backend - affiliate link management and analytics API (Node.js + Express + MongoDB)",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "seed": "node seed/seed.js"
+  },
+  "keywords": [
+    "affiliate",
+    "link-shortener",
+    "analytics",
+    "express",
+    "mongodb"
+  ],
+  "author": "LinkEagle",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "geoip-lite": "^1.4.10",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.5.1",
+    "morgan": "^1.10.0",
+    "ua-parser-js": "^1.0.38"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
